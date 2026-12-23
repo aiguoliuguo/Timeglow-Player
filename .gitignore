@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+.venv/
+.pytest_cache/
+
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+*.csproj
+*.sln
+*.user
+*.pidb
+
+# Secrets & local configs
+.env
+.env.*
+*.local.json
+*secret*
+*cookie*
+*session*
+
+# OS
+.DS_Store
+Thumbs.db
