@@ -6,6 +6,32 @@ An original, full-stack VRChat media & KTV player built from scratch for **Timeg
 
 ---
 
+## Public Statement & Why We Open-Sourced This
+
+We are publishing this repository in direct response to recent accusations on X/Twitter (from `@Miro_355` and quote-tweets framing this as *"stealing everything with AI"*) claiming that Timeglow KTV copied another creator's world features and was motivated by profit. Rather than arguing with cropped screenshots, we are putting our **entire original player codebase** in the open for anyone to inspect:
+
+1. **Owning our mistake cleanly:** Inspecting a competitor's public world bundle size and mocking it in a private QQ group was immature and inappropriate. We take responsibility for that behavior and will not repeat it.
+2. **Inspecting is not stealing:** Zero lines of Udon code, zero shaders, zero UI assets, zero prefabs, and zero backend code from `@Miro_355`'s worlds exist in Timeglow KTV. Bilibili playback, NetEase search, and scrolling danmaku are public web platforms—not one creator's exclusive IP. Meanwhile, Timeglow KTV's core features (on-client GPU shader vocal separation via `StemgenRT`, real-time GPU pitch shifting, word-by-word sweeping dual-language lyrics, multiplayer chorus sync, batched UdonSharp danmaku, 12-bit UTF-16 transport, and 65,535-slot URL pool) are built from scratch and do not exist in the accuser's worlds. **If anyone believes a single line or asset was copied, please open an Issue citing the exact file and line for public verification.**
+3. **Timeline omitted from the X thread:** The `Nov 12` QQ chat screenshot posted on X took place **one day after** `@Miro_355` updated all 4 of his public worlds on **Nov 11** (`孤`, `Let me decay`, `悚`, `[CN] 简-BiliPlayer`) to display an in-world banner reading `"欢迎拾光KTV作者前来观摩抄袭"` (*"Welcome Timeglow KTV author to come copy us"*) alongside repeated accusations in his VRChat profile bio.
+4. **100% Free Core vs. Video Player Paywall:** Every search, playback, danmaku, lyrics, chorus, and GPU AI vocal-separation feature in Timeglow KTV is **100% free with zero hourly limits**; voluntary donations cover server costs and grant cosmetics only (credits wall, name tags, floor halos, room themes). By contrast, the accuser's worlds enforce hourly limits on non-paying users and lock full-time video player usage, playback history, instance sharing, and a search prefab behind **¥5–¥40/month (¥50–¥400/year)** paid tiers.
+
+<details>
+<summary><b>View Visual Receipts (Nov 11 → Nov 12 Timeline &amp; Paywall vs. 100% Free Comparison)</b></summary>
+
+<br/>
+
+**1. Timeline: Nov 11 callout across 4 public worlds → Nov 12 cropped QQ chat**
+
+![Timeline comparison](docs/assets/timeline.png)
+
+**2. Monetization: Video Player Paywall (¥5–¥40/mo) vs. Timeglow KTV 100% Free Core**
+
+![Paywall vs Free comparison](docs/assets/paywall_vs_free.png)
+
+</details>
+
+---
+
 ## Core Capabilities
 
 - **On-Client Real-Time GPU AI Vocal Separation & Pitch Shifting**
